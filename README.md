@@ -47,12 +47,10 @@ Different Kotlin versions require different versions of the plugin/library:
 
 | Kotlin        | kotlinx-resources                |
 | ------------- | -------------------------------- |
-| 2.1 and above | 0.10 and above                   |
+| 2.5 and above | 0.17 and above                   |
+| 2.1 up to 2.4 | 0.10 up to 0.16                  |
 | 2.0           | 0.9                              |
 | 1.9 and below | 0.8 and below (plus `k1` branch) |
-
-The JVM library built with Kotlin 2.5 requires a Kotlin 2.4 or newer compiler. If you use Kotlin 2.3 on the JVM, stay on kotlinx-resources 0.16.3.
-Also stay on 0.16.3 if you need `macosX64`, `tvosX64`, `watchosX64`, or `watchosArm32`; Kotlin 2.5 no longer compiles those targets.
 
 ## Usage
 

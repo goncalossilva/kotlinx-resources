@@ -4,6 +4,8 @@ Notable changes are documented in this file, whose format follows [Keep a Change
 
 ## [Unreleased]
 
+## [0.17.0] - 2026-12-06
+
 ### Removed
 
 - **Breaking:** The library no longer publishes `macosX64`, `tvosX64`, `watchosX64`, or `watchosArm32` artifacts because [Kotlin 2.5.0 no longer compiles these targets](https://kotlinlang.org/docs/whatsnew25.html#support-for-xcode-27-and-changes-to-native-target-support).

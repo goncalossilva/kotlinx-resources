@@ -47,7 +47,8 @@ Different Kotlin versions require different versions of the plugin/library:
 
 | Kotlin        | kotlinx-resources                |
 | ------------- | -------------------------------- |
-| 2.1 and above | 0.10 and above                   |
+| 2.5 and above | 0.17 and above                   |
+| 2.1 up to 2.4 | 0.10 up to 0.16                  |
 | 2.0           | 0.9                              |
 | 1.9 and below | 0.8 and below (plus `k1` branch) |
 

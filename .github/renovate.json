@@ -1,8 +1,13 @@
 {
   "extends": [
     "config:base",
-    ":disableDependencyDashboard"
+    ":disableDependencyDashboard",
+    ":timezone(Europe/Lisbon)"
   ],
+  "schedule": ["* * * * 1"],
+  "minimumReleaseAge": "7 days",
+  "minimumReleaseAgeBehaviour": "timestamp-optional",
+  "internalChecksFilter": "strict",
   "packageRules": [
     {
       "groupName": "Kotlin dependencies",
